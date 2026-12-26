@@ -1,0 +1,9 @@
+group,exposure,per,incidents,odds_ratio,ci_low,ci_high,p_value
+Construction,tmax_c,1,32,0.823,0.605,1.12,0.215
+Construction,tmax_3day_c,1,32,0.778,0.525,1.154,0.213
+Construction,wbgt_est_c,1,32,0.897,0.594,1.354,0.605
+Construction,rain_day,1,31,1.04,0.434,2.493,0.929
+All industries,tmax_c,1,92,0.947,0.8,1.121,0.529
+All industries,tmax_3day_c,1,91,0.969,0.774,1.213,0.783
+All industries,wbgt_est_c,1,92,1.004,0.798,1.263,0.976
+All industries,rain_day,1,91,1.253,0.757,2.075,0.381
