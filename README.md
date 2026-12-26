@@ -59,13 +59,15 @@ Daily weather variables (`data/processed/daily_weather_changi.csv`):
 | `wbgt_est_c` | °C | Approximate wet-bulb globe temperature from `tmax_c` and `dewpoint_c`; ignores sun and wind |
 | `tmax_3day_c` | °C | Mean of `tmax_c` over the day and the two days before |
 
-The 97 deaths in the fatalities file match the 37, 46 and 14 deaths that MOM reported for 2021, 2022 and the first half of 2023.
+The fatalities file reconciles with MOM's [WSH National Statistics](https://www.mom.gov.sg/workplace-safety-and-health/wsh-reports-and-statistics) reports for the two full years it covers: 37 deaths in 2021 and 46 in 2022, of which 13 and 14 were in construction.
+
+MOM no longer publishes the incident-level list at its original address, so the file cannot currently be extended or re-checked row by row from that source.
 
 ## Limitations
 
 - **Few events.** 34 construction deaths in 30 months. Effects of the size reported in the wider literature (around 1% more injuries per 1 °C) are far too small to see here.
 - **Deaths only.** Injuries and near-misses are much more numerous and more plausibly heat-related, but are not in this data.
-- **No cause of death.** Falls and struck-by incidents dominate construction fatalities. The MOM incident descriptions were not transcribed.
+- **No cause of death.** Falls and struck-by incidents dominate construction fatalities. The MOM incident descriptions were not transcribed, and the list is no longer online.
 - **One station, daily values.** Changi stands in for the whole island, and the hour of the incident is unknown.
 - **Estimated heat stress.** WBGT is approximated; measured WBGT was not published for this period.
 - **Rainfall amounts from GSOD are unreliable** in a few months, so rain is analysed only as rain day versus dry day.
